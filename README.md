@@ -19,13 +19,26 @@
 
 ## 📖 Overview
 
-Crypto Tracker is a responsive, single-page cryptocurrency dashboard built with React 19 and Vite 7. It presents real-time market information in a dark, mobile-friendly interface and uses the CoinGecko public REST API as its only external data source.
+> **Crypto Tracker** is a modern, responsive cryptocurrency dashboard for exploring live market data in a clean, dark interface.
 
-The home page retrieves the top 100 cryptocurrencies by market capitalization and refreshes the collection every three seconds. Users can instantly search by a coin's name or ticker symbol, sort the results by rank, name, current price, 24-hour price change, or market capitalization, and switch between grid and list layouts. Cryptocurrency cards summarize the selected coin's icon, rank, USD price, 24-hour movement, market capitalization, and trading volume.
+Built with **React 19**, **Vite 7**, and **CoinGecko's public API**, the application gives users a fast way to monitor the crypto market without requiring a backend, authentication, or API key.
 
-Selecting a card navigates to a dedicated coin detail route through React Router. The detail view requests full coin information and seven days of historical USD prices, then presents the current price, 24-hour high and low, market rank, market capitalization, 24-hour volume, circulating supply, total supply, and an interactive Recharts line chart. Loading states, unavailable coin states, and navigation back to the market overview are handled within the interface.
+### 🔍 What You Can Do
 
-The application is entirely client-side, with no backend, database, authentication, or API key required. Numeric values are consistently formatted through shared utility functions, market values are abbreviated into millions, billions, or trillions where appropriate, and small coin prices are shown with increased precision.
+| Feature | Details |
+| :--- | :--- |
+| **Live Market Data** | Browse the top 100 cryptocurrencies refreshed every three seconds |
+| **Smart Search** | Find coins instantly by name or ticker symbol |
+| **Flexible Sorting** | Sort by rank, name, price, 24-hour change, or market cap |
+| **Custom Views** | Switch seamlessly between grid and list layouts |
+| **Coin Details** | Explore price, rank, market cap, volume, supply, and 24-hour range |
+| **Price History** | View seven days of market movement in an interactive chart |
+
+### 🧭 How It Works
+
+The home page presents a searchable and sortable overview of the cryptocurrency market. Each coin card includes the coin icon, rank, USD price, 24-hour movement, market capitalization, and trading volume.
+
+Selecting a card opens a dedicated detail page powered by **React Router**. The page combines full coin details from CoinGecko with seven days of historical USD prices rendered through **Recharts**, while shared formatting utilities keep prices and large market values easy to read.
 
 ## ✨ Features
 
