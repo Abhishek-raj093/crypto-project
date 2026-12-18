@@ -1,10 +1,10 @@
-# Crypto Tracker
+# 🚀 Crypto Tracker
 
 A responsive React cryptocurrency dashboard that displays live market data from the CoinGecko API. Browse the top cryptocurrencies, search and sort results, switch between grid and list views, and open a coin page for detailed market information and a seven-day price chart.
 
 ![Crypto Tracker preview](public/Hero.png)
 
-## Features
+## ✨ Features
 
 - Live cryptocurrency prices and 24-hour change data
 - Search by coin name or symbol
@@ -15,7 +15,7 @@ A responsive React cryptocurrency dashboard that displays live market data from 
 - Market cap, trading volume, supply, high, and low information
 - Responsive dark interface
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - React 19
 - Vite 7
@@ -24,20 +24,20 @@ A responsive React cryptocurrency dashboard that displays live market data from 
 - CoinGecko API
 - Vanilla CSS
 
-## Getting Started
+## 🚀 Getting Started
 
-### Prerequisites
+### 📋 Prerequisites
 
 - Node.js 20 or newer
 - npm
 
-### Installation
+### 📦 Installation
 
 ```bash
 npm install
 ```
 
-### Run Locally
+### ▶️ Run Locally
 
 ```bash
 npm run dev
@@ -45,7 +45,7 @@ npm run dev
 
 Open the local URL printed by Vite, usually `http://localhost:5173`.
 
-## Available Scripts
+## 🧰 Available Scripts
 
 | Command | Description |
 | --- | --- |
@@ -54,7 +54,7 @@ Open the local URL printed by Vite, usually `http://localhost:5173`.
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run ESLint |
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 crypto-project/
@@ -77,13 +77,13 @@ crypto-project/
 └── vite.config.js
 ```
 
-## How It Works
+## ⚙️ How It Works
 
 The home page requests the 100 largest coins by market cap from CoinGecko and refreshes the data every three seconds. Search and sorting are handled in the browser.
 
 Selecting a cryptocurrency opens `/coin/:id`, where the app fetches detailed coin data and seven days of market-chart prices.
 
-## API Information
+## 🌐 API Information
 
 This project uses the public, unauthenticated CoinGecko API endpoints:
 
@@ -93,6 +93,6 @@ This project uses the public, unauthenticated CoinGecko API endpoints:
 
 No API key or environment variables are required. CoinGecko public API rate limits and availability may affect live updates.
 
-## License
+## 📄 License
 
 No license has been specified for this project.
