@@ -19,11 +19,13 @@
 
 ## 📖 Overview
 
-Crypto Tracker is a responsive, browser-based cryptocurrency dashboard built with React and Vite. It displays live market data from the CoinGecko API and provides a simple, polished interface for exploring the largest cryptocurrencies.
+Crypto Tracker is a responsive, single-page cryptocurrency dashboard built with React 19 and Vite 7. It presents real-time market information in a dark, mobile-friendly interface and uses the CoinGecko public REST API as its only external data source.
 
-Users can browse the top 100 coins by market capitalization, search by coin name or symbol, sort results by rank or market data, and switch between grid and list layouts. Selecting a coin opens a dedicated detail page with current price, 24-hour range, market statistics, and a seven-day price chart.
+The home page retrieves the top 100 cryptocurrencies by market capitalization and refreshes the collection every three seconds. Users can instantly search by a coin's name or ticker symbol, sort the results by rank, name, current price, 24-hour price change, or market capitalization, and switch between grid and list layouts. Cryptocurrency cards summarize the selected coin's icon, rank, USD price, 24-hour movement, market capitalization, and trading volume.
 
-The project runs entirely on the client and does not require a backend or API key. Market data is loaded from CoinGecko's public API and refreshed every three seconds on the home page.
+Selecting a card navigates to a dedicated coin detail route through React Router. The detail view requests full coin information and seven days of historical USD prices, then presents the current price, 24-hour high and low, market rank, market capitalization, 24-hour volume, circulating supply, total supply, and an interactive Recharts line chart. Loading states, unavailable coin states, and navigation back to the market overview are handled within the interface.
+
+The application is entirely client-side, with no backend, database, authentication, or API key required. Numeric values are consistently formatted through shared utility functions, market values are abbreviated into millions, billions, or trillions where appropriate, and small coin prices are shown with increased precision.
 
 ## ✨ Features
 
